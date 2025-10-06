@@ -1,0 +1,27 @@
+.textarea-box {
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.analyze-btn {
+    background: none;
+    color: black;
+    border: 1.5px solid black;
+    border-radius: 6px !important;
+    padding: 9px 20px !important;
+    font-weight: bold !important;
+    transition: background 0.7s, color 0.7s;
+}
+
+.analyze-btn:hover {
+    background-color: #007b9e !important;
+    border-color: #007b9e;
+    color: white;
+}
+
+.alert {
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
